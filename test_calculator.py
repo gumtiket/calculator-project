@@ -1,6 +1,5 @@
 import pytest
-from calculator import add
-
+from calculator import add, multiply
 
 # ─── 덧셈 ───────────────────────────
 class TestAdd:
@@ -12,3 +11,12 @@ class TestAdd:
 
     def test_add_zero(self):
         assert add(5, 0) == 5
+
+
+class TestMultiply:
+    def test_multiply_positive(self):
+        assert multiply(2, 3) == 6
+    def test_multiply_negative(self):
+        assert multiply(-1, -2) == 2
+    def test_multiply_negative(self):
+        assert multiply(3, 0) == 0
