@@ -2,7 +2,7 @@ import pytest
 from calculator import add
 
 
-# ─── 덧셈 ────────────────────────────────
+# ─── 덧셈 ───────────────────────────
 class TestAdd:
     def test_add_positive(self):
         assert add(2, 3) == 5
@@ -12,4 +12,3 @@ class TestAdd:
 
     def test_add_zero(self):
         assert add(5, 0) == 5
-        
