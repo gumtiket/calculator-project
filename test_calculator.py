@@ -1,5 +1,5 @@
 import pytest
-from calculator import add, multiply
+from calculator import add, multiply, divide
 
 # ─── 덧셈 ───────────────────────────
 class TestAdd:
@@ -20,3 +20,14 @@ class TestMultiply:
         assert multiply(-1, -2) == 2
     def test_multiply_negative(self):
         assert multiply(3, 0) == 0
+
+class TestDivide:
+    def test_divide_basic(self):
+        assert divide(10, 2) == 5.0
+
+    def test_divide_float_result(self):
+        assert divide(7, 2) == 3.5
+
+    def test_divide_by_zero_raises(self):
+        with pytest.raises(ValueError):
+            divide(5, 0)
